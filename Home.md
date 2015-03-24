@@ -1,9 +1,5 @@
-Logic books
-===========
-
-* <http://en.wikibooks.org/wiki/Logic_for_Computer_Scientists>
-
-
+Logika könyvek:
+* <https://en.wikibooks.org/wiki/Logic_for_Computer_Scientists>
 
 Javasolt olvasnivaló:
 * **Smullyan** könyvei, pl. **Mi a címe ennek a könyvnek?**
